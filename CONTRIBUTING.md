@@ -10,7 +10,9 @@ uv run pytest
 uv run ruff check . && uv run ruff format --check .
 ```
 
-CI runs both on Linux and macOS, in `.github/workflows/tests.yml`.
+CI runs both on Linux, in `.github/workflows/tests.yml`. macOS is commented out there, because its
+runners can queue for long. Vox still supports macOS: run the tests on a Mac before you merge a
+change to what differs there, the voice call's detection and the App Server's socket.
 
 ## Evaluations
 
