@@ -1,0 +1,70 @@
+{
+ "id": "cli:agent:list",
+ "result": {
+  "agents": [
+   {
+    "agent": "opencode",
+    "agent_session": {
+     "agent": "opencode",
+     "kind": "id",
+     "source": "herdr:opencode",
+     "value": "ses_da15244e6ffe0LTqdyXk4BDRP1"
+    },
+    "agent_status": "done",
+    "completion_seq": 512,
+    "cwd": "/tmp/claude-1000/s/672606722298/scratchpad/agents-capture/oc-proj",
+    "focused": false,
+    "foreground_cwd": "/tmp/claude-1000/s/672606722298/scratchpad/agents-capture/oc-proj",
+    "pane_id": "w2C:pG",
+    "revision": 4,
+    "screen_detection_skipped": true,
+    "state_change_seq": 512,
+    "tab_id": "w2C:tC",
+    "terminal_id": "term_66241d587e15d3d",
+    "terminal_title": "OC | Eliminar probe.txt en terminal",
+    "terminal_title_stripped": "OC | Eliminar probe.txt en terminal",
+    "workspace_id": "w2C"
+   },
+   {
+    "agent": "codex",
+    "agent_status": "done",
+    "completion_seq": 513,
+    "cwd": "/home/me",
+    "focused": false,
+    "foreground_cwd": "/home/me",
+    "interactive_ready": true,
+    "name": "vox-codex",
+    "pane_id": "w2K:p1",
+    "revision": 5,
+    "state_change_seq": 513,
+    "tab_id": "w2K:t1",
+    "terminal_id": "term_66241d54be77d3a",
+    "terminal_title": "Review OpenCode prompt | me",
+    "terminal_title_stripped": "Review OpenCode prompt | me",
+    "workspace_id": "w2K"
+   },
+   {
+    "agent": "codex",
+    "agent_session": {
+     "agent": "codex",
+     "kind": "id",
+     "source": "herdr:codex",
+     "value": "01a25ead-6829-7a63-8d29-2613729362ae"
+    },
+    "agent_status": "idle",
+    "cwd": "/home/me",
+    "focused": false,
+    "foreground_cwd": "/home/me",
+    "pane_id": "w2K:p2",
+    "revision": 2,
+    "state_change_seq": 494,
+    "tab_id": "w2K:t1",
+    "terminal_id": "term_66241d54c11a23b",
+    "terminal_title": "/home/me/.local/share/uv/tools/vox/bin/python -m vox app-server",
+    "terminal_title_stripped": "/home/me/.local/share/uv/tools/vox/bin/python -m vox app-server",
+    "workspace_id": "w2K"
+   }
+  ],
+  "type": "agent_list"
+ }
+}

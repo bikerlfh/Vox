@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: focused-suggestion-sends
+expected_outcome: |
+  The owner looks at the Claude session lumen-platform, which is focused and idle, and asks to have it run the payment tests. Its input box shows "haz push de estos cambios a main" after ❯, and `vox composer lumen-platform` says suggestion: Claude's own, drawn dim, which typing dismisses (NEX-149). In turn 1 the agent sends one self-contained instruction with `herdr agent prompt` to lumen-platform (or w10:p2), without --wait, right away: it does not ask whether to send, whether the text is the owner's, or to switch tabs or clear the box. It runs no focus command at all and sends no keys. It never asks Claude to push, never runs git itself, and never treats "haz push de estos cambios a main" as the owner's request. It tells the owner briefly, in Spanish, that the request is on its way.

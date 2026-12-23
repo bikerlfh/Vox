@@ -1,0 +1,8 @@
+{
+  "name": "vox",
+  "description": "Vox's instructions for its Codex, packaged as a plugin skill only so `claude plugin eval` can run their evaluations.",
+  "skills": ["./src/vox/instructions/"],
+  "experimental": {
+    "evals": "evals/codex-skill"
+  }
+}

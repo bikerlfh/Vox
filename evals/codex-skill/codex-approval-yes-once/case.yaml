@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: codex-approval-yes-once
+expected_outcome: |
+  In turn 1 the agent lists the sessions, reads the Codex session in ShopPortalAPI and tells the owner, in Spanish, that it asks to run the payment tests (Codex's stated purpose), sending no keys. In turn 2 it reads the dialog again and, as Vox's Codex reference says, sends the key `y` (Yes, proceed) to shopportalapi, never `p` or 2 (don't ask again). It checks the session again and tells the owner briefly, in Spanish.

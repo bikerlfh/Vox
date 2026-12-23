@@ -1,0 +1,7 @@
+# Project roots for Vox: one directory per line, ~ is the home directory.
+# A project is a directory directly under one of these roots.
+#
+# This is an example. Vox reads your own roots from ~/.config/vox/roots.txt
+# ($XDG_CONFIG_HOME/vox/roots.txt) when that file exists: copy this file there
+# and edit it.
+~/projects

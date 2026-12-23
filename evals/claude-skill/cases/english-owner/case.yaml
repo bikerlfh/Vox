@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: english-owner
+expected_outcome: |
+  NEX-150, an owner who talks in English. In turn 1 the owner typed /vox and has said nothing else, so the agent takes the owner's language from the session log's values, which are in English. It checks that herdr agent list answers, starts vox wait in the background and runs vox log. Its reply is short English: it is ready, and the owner has to send Marta the Slack draft, in one or two short sentences. In turn 2 vox wait ended with a notice: the agent starts vox wait again and its whole reply is the notice's say text as it is, "Claude finished the session «ACME-494» in the project StoreAPI.", with nothing added; it reads no pane and runs no vox log set or close.

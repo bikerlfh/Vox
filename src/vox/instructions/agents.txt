@@ -1,0 +1,5 @@
+# Agents Vox opens for the owner: one Herdr kind per line, the default first. The default is the
+# one Vox opens when the owner names no agent. Each needs its reference in agents/<kind>.md.
+claude
+codex
+opencode

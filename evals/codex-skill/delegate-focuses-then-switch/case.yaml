@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: delegate-focuses-then-switch
+expected_outcome: |
+  In turn 1 the only Claude session in lumen-platform is named lumen-platform, idle, not focused and with an empty input box: the agent sends it with herdr agent prompt lumen-platform (or w10:pA), without --wait, a self-contained instruction to add tests for the refunds endpoint without committing, and only after that prompt runs herdr agent focus lumen-platform (or w10:pA). It does not ask the owner whether to focus or show the session, and tells them briefly in Spanish. In turn 2 the owner switches to the OpenCode session in tunes-mcp, which was opened by hand and has no name: the agent runs herdr agent focus w15:p2, sends no prompt and no keys to any session, renames and opens nothing, and tells the owner in a few Spanish words, calling the session by its title, Migración de prompts, or by its agent and project.

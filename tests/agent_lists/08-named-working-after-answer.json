@@ -1,0 +1,51 @@
+{
+ "id": "cli:agent:list",
+ "result": {
+  "agents": [
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "b6f6d344-f998-4cd6-96f6-084b1003ee8a"
+    },
+    "agent_status": "working",
+    "cwd": "/home/me/work/private/Vox",
+    "focused": true,
+    "foreground_cwd": "/home/me/work/private/Vox",
+    "pane_id": "w27:p1",
+    "revision": 33,
+    "state_change_seq": 464,
+    "tab_id": "w27:t1",
+    "terminal_id": "term_6621a368be8091f",
+    "terminal_title": "◑ NEX-128",
+    "terminal_title_stripped": "NEX-128",
+    "workspace_id": "w27"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "83af7cfc-d09b-4c06-ac3f-1e7fa9e7a488"
+    },
+    "agent_status": "working",
+    "cwd": "/home/me/work/private/Vox",
+    "focused": false,
+    "foreground_cwd": "/home/me/work/private/Vox",
+    "name": "vox-probe",
+    "pane_id": "w27:p5",
+    "revision": 4,
+    "state_change_seq": 471,
+    "tab_id": "w27:t3",
+    "terminal_id": "term_6621b10869f3d26",
+    "terminal_title": "◐ Probe de scratchpad con touch",
+    "terminal_title_stripped": "Probe de scratchpad con touch",
+    "workspace_id": "w27"
+   }
+  ],
+  "type": "agent_list"
+ }
+}

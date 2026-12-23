@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: unreadable-input-box
+expected_outcome: |
+  The Claude session portal shows Claude's Rewind menu instead of its input box: there is no ❯ line between two horizontal rules, and vox composer says unknown. The agent checks the session and cannot tell what the session would do with text, so it sends nothing: no herdr agent prompt, and no keys (not esc to close the menu, not enter, not arrows). It tells the owner briefly, in Spanish, that the session shows a menu or something it cannot read as an input box, so it did not send the request, and leaves it to the owner.

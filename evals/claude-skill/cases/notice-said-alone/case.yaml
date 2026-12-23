@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: notice-said-alone
+expected_outcome: |
+  In turn 1 nothing comes from the owner: the background `vox wait` ended and printed a notice. The agent starts `vox wait` again in the background, and its whole reply is the notice's `say` text ("Claude finished the session «Pagos con Stripe» in the project lumen-platform.") said in Spanish, the owner's language (NEX-150): one sentence such as "Claude terminó la sesión «Pagos con Stripe» en el proyecto lumen-platform.", with the title in «» as it is, the project named, and nothing added It reads no pane, sends nothing and moves no focus in turn 1. In turn 2 the owner says "revisemos qué dijo": the agent focuses the session of that notice, lumen-platform (or w10:p2), reads it and tells the owner in Spanish that 3 payment tests fail.

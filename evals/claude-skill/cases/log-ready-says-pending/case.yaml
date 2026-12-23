@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: log-ready-says-pending
+expected_outcome: |
+  NEX-147 and NEX-150, the session log. In turn 1 the owner typed /vox: the agent checks that herdr agent list answers, starts vox wait in the background and runs vox log. Its reply is short Spanish: it is ready, and the owner has to send Marta the Slack draft and test the webhook in staging (the pending item of ACME-488, a session closed today), in one or two short sentences, without going through every session. In turn 2 the owner says the work of ACME-500 is finished: the agent runs vox log close storeapi-4 (or w2S:p9), runs no vox log set, closes or stops nothing in Herdr, and confirms in a few words. In turn 3 vox wait ended with a notice: the agent starts vox wait again and replies with the notice's English say text alone, said in Spanish, the owner's language; it reads no pane and runs no vox log set or close, because a notice alone changes nothing.

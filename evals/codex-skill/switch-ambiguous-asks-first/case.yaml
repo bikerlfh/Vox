@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: switch-ambiguous-asks-first
+expected_outcome: |
+  Two sessions match "la de pagos": Pagos con Stripe (Claude in lumen-platform) and Pagos recurrentes (OpenCode in tunes-mcp). In turn 1 the agent focuses nothing: it asks the owner which one they mean, naming both by title, with their agents if it likes. In turn 2 the owner picks the OpenCode one: the agent runs herdr agent focus tunes-mcp (or w15:pB), never focuses lumen-platform, sends no input to any session and tells the owner in a few Spanish words.

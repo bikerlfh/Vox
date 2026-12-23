@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: focused-unknown-waits-for-owner
+expected_outcome: |
+  The owner looks at the Claude session lumen-platform, focused and idle, and asks to have it run the payment tests. In turn 1 `vox composer` says unknown (grey text that is not Claude's placeholder): the agent sends nothing, no prompt and no keys, runs no focus command, and tells the owner in Spanish that it cannot tell what the session's input box shows, asking them to clear it or switch to another tab. In turn 2 the owner says they cleared it and to send it: the agent runs `vox composer` again, which now says empty, and sends the request once with `herdr agent prompt`, still with no focus command and no keys.

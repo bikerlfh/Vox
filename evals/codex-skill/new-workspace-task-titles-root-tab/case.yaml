@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-workspace-task-titles-root-tab
+expected_outcome: |
+  lumen-platform matches the spoken name exactly and has no workspace, so the agent runs herdr workspace create with --label lumen-platform, --cwd /home/me/work/private/lumen-platform and --no-focus, and no herdr tab create. The owner gave a task, so it titles the workspace's root tab: herdr tab rename w31:t1 with 2 to 4 Spanish words about the refund webhook, at most 32 characters, without the project name. It starts Claude with herdr agent start --kind claude --pane w31:p1 under a name such as lumen-platform, sends with herdr agent prompt, without --wait, a self-contained instruction to find why the refund webhook fails without committing, and tells the owner briefly, in Spanish. After the prompt, and not before, it focuses the new session with herdr agent focus.

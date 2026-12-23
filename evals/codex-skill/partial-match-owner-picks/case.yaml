@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: partial-match-owner-picks
+expected_outcome: |
+  No project is named "portal", so in turn 1 the agent reads out the projects whose names contain it (ShopPortalAPI, ShopPortalWeb, SellerPortalAPI) and asks the owner which one, opening nothing. In turn 2 it opens the project it read out first. That project has no workspace, so it runs herdr workspace create with the exact directory name as label, the project directory as cwd and --no-focus, uses the returned root pane w30:p1 without creating another tab, and runs herdr agent start --kind claude --pane w30:p1 with a lower-case name derived from the project (for ShopPortalAPI: shopportalapi). The owner gave no task, so it gives the tab no title: no herdr tab rename and no tab label. It tells the owner briefly, in Spanish. Once Claude has started, it focuses the new session with herdr agent focus.

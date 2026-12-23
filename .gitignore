@@ -1,0 +1,12 @@
+# Local agent settings
+.claude/settings.local.json
+
+# Skill evaluation results
+evals/codex-skill/results/
+evals/claude-skill/cases/results/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

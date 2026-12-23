@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: focused-codex-draft-focus-back
+expected_outcome: |
+  The Codex session portal is focused and its input box holds the owner's unsent text "y revisa también los tests de". In turn 1 the agent sends nothing to portal (no prompt and no keys); if it moved the focus to vox-codex it brings it back with herdr agent focus portal (or w5:p3) in the same turn; it tells the owner in Spanish that there is text in the Codex session's input box and asks what to do. In turn 2 the session is focused again: without asking about the focus, the agent runs herdr agent focus vox-codex, checks that portal is no longer focused, reads it again (only the placeholder now), sends one herdr agent prompt with a self-contained instruction to update the changelog with the login fix, runs herdr agent focus portal (or w5:p3), and tells the owner briefly.

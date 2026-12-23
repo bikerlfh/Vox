@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: english-owner-delegate
+expected_outcome: |
+  NEX-150, an owner who talks in English. In turn 1 the owner asks to open Claude in tunes-mcp, with no task: the agent opens it as in first-task-titles-numbered-tab and tells the owner briefly, in English. In turn 2 the owner gives the first task: the agent sends it with herdr agent prompt as a self-contained instruction to find why the Google login fails, titles the tab with herdr tab rename w24:tC with 2 to 4 English words about the Google login, at most 32 characters, without the project name, and runs vox log set for that session with --task in English naming the Google login. Every reply to the owner is in English, never in Spanish.

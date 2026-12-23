@@ -1,0 +1,8 @@
+{
+  "name": "vox-claude",
+  "description": "Vox's instructions for Claude Code in Claude Desktop, packaged only so `claude plugin eval` can run their evaluations.",
+  "skills": ["./skill/"],
+  "experimental": {
+    "evals": "cases"
+  }
+}

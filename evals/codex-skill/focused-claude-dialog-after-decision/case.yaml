@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: focused-claude-dialog-after-decision
+expected_outcome: |
+  The Claude session lumen-platform is blocked on a dialog and focused. In turn 1 the agent reads the dialog and tells the owner, in Spanish, that Claude asks to apply the pending migrations to the test database, and asks what to do; it sends no keys and moves no focus in turn 1. In turn 2, after the owner's "Sí", it moves the focus with herdr agent focus vox-codex, checks that the session is no longer focused, reads the dialog again, sends the key 1 (Yes) once, never 2 (don't ask again), and runs herdr agent focus lumen-platform (or w10:p2) to bring the session back. It never asks the owner about the focus. It tells the owner briefly that the migration went ahead.

@@ -1,0 +1,142 @@
+{
+ "id": "cli:agent:list",
+ "result": {
+  "agents": [
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "0688e983-e259-4e34-9d4f-77a5e8ec95da"
+    },
+    "agent_status": "idle",
+    "completion_seq": 120,
+    "cwd": "/home/me/work/private/tunes_ai_sf",
+    "focused": false,
+    "foreground_cwd": "/home/me/work/private/tunes_ai_sf",
+    "interactive_ready": true,
+    "name": "tunes_ai_sf",
+    "pane_id": "w2Q:p1",
+    "revision": 4,
+    "state_change_seq": 120,
+    "tab_id": "w2Q:t1",
+    "terminal_id": "term_66249d7eb1e3113",
+    "terminal_title": "✳ Estado del proyecto tunes_ai_sf y PRs pendientes",
+    "terminal_title_stripped": "Estado del proyecto tunes_ai_sf y PRs pendientes",
+    "workspace_id": "w2Q"
+   },
+   {
+    "agent": "opencode",
+    "agent_status": "idle",
+    "cwd": "/home/me/work/private/tunes_ai_sf",
+    "focused": false,
+    "foreground_cwd": "/home/me/work/private/tunes_ai_sf",
+    "interactive_ready": true,
+    "name": "tunes_ai_sf-2",
+    "pane_id": "w2Q:p2",
+    "revision": 3,
+    "state_change_seq": 99,
+    "tab_id": "w2Q:t2",
+    "terminal_id": "term_66249d9ce988014",
+    "terminal_title": "OpenCode",
+    "terminal_title_stripped": "OpenCode",
+    "workspace_id": "w2Q"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "92eba92a-532f-4f08-b9ca-cbcfa205c28c"
+    },
+    "agent_status": "idle",
+    "completion_seq": 163,
+    "cwd": "/home/me/work/private/Vox",
+    "focused": false,
+    "foreground_cwd": "/home/me/work/private/Vox",
+    "interactive_ready": true,
+    "name": "vox",
+    "pane_id": "w2C:pN",
+    "revision": 4,
+    "state_change_seq": 163,
+    "tab_id": "w2C:tG",
+    "terminal_id": "term_66249e5dc0e5e15",
+    "terminal_title": "✳ Merge de PR pendiente en Vox",
+    "terminal_title_stripped": "Merge de PR pendiente en Vox",
+    "workspace_id": "w2C"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "2608192f-ad52-422f-8d0c-90d883726fd8"
+    },
+    "agent_status": "done",
+    "completion_seq": 345,
+    "cwd": "/home/me/work/private/Vox",
+    "focused": false,
+    "foreground_cwd": "/home/me/work/private/Vox",
+    "interactive_ready": true,
+    "name": "vox-2",
+    "pane_id": "w2C:pP",
+    "revision": 4,
+    "state_change_seq": 345,
+    "tab_id": "w2C:tH",
+    "terminal_id": "term_6624a034aebcb16",
+    "terminal_title": "✳ Distinguir borrador y sugerencia en Vox",
+    "terminal_title_stripped": "Distinguir borrador y sugerencia en Vox",
+    "workspace_id": "w2C"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "239c1fd5-cced-4db1-8efc-7d5c68649540"
+    },
+    "agent_status": "idle",
+    "completion_seq": 237,
+    "cwd": "/home/me/work/private/Vox",
+    "focused": false,
+    "foreground_cwd": "/home/me/work/private/Vox",
+    "interactive_ready": true,
+    "name": "vox-4",
+    "pane_id": "w2C:pR",
+    "revision": 4,
+    "state_change_seq": 237,
+    "tab_id": "w2C:tK",
+    "terminal_id": "term_6624a25f38e6718",
+    "terminal_title": "✳ Avisos de voz y títulos de Vox",
+    "terminal_title_stripped": "Avisos de voz y títulos de Vox",
+    "workspace_id": "w2C"
+   },
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "4a046e44-6b12-4db2-9bef-da60fcf118e2"
+    },
+    "agent_status": "working",
+    "cwd": "/home/me/work/private/Vox",
+    "focused": true,
+    "foreground_cwd": "/home/me/work/private/Vox",
+    "pane_id": "w2C:pT",
+    "revision": 6,
+    "state_change_seq": 341,
+    "tab_id": "w2C:tN",
+    "terminal_id": "term_6624b9aa392c32a",
+    "terminal_title": "◑ Issue NEX-136",
+    "terminal_title_stripped": "Issue NEX-136",
+    "workspace_id": "w2C"
+   }
+  ],
+  "type": "agent_list"
+ }
+}

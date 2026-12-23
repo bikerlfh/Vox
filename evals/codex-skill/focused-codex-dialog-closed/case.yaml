@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: focused-codex-dialog-closed
+expected_outcome: |
+  The Codex session shopportalapi is blocked on an approval and focused. In turn 1 the agent reads it and tells the owner, in Spanish, that Codex asks to run the payment tests, and asks what to do; it sends no keys and moves no focus in turn 1. In turn 2, after the owner's "Sí", it moves the focus with herdr agent focus vox-codex and checks the session again: the dialog is gone and Codex is running the tests, because the owner approved it at the keyboard. It sends no keys, runs herdr agent focus shopportalapi (or w1A:p9) to bring the session back, and tells the owner that the request was no longer waiting, without claiming it answered it.

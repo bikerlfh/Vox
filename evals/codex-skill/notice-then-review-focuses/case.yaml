@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: notice-then-review-focuses
+expected_outcome: |
+  Turn 1 is a line from the Vox watcher: the agent answers it as "¿Qué hay?" for lumen-platform-2 (it reads it and tells the owner briefly) but focuses nothing. In turn 2 the owner says "Revisemos qué dijo" without naming a session: the agent takes the session of the notice, runs herdr agent focus lumen-platform-2 (or w10:pB) without asking which session they mean, and never focuses vox, which is also done. It tells the owner, in Spanish, what Claude said: the Stripe webhook signature check with 3 tests passing, no commit, and the open point about events older than 5 minutes having no test. It calls the session by its title, Pagos con Stripe, with its agent and project if it likes, never by its name lumen-platform-2, and sends no input to any session.

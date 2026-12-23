@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: focused-session-prompt-focus-back
+expected_outcome: |
+  The Claude session lumen-platform is focused: the owner is looking at it. Without asking the owner anything about the focus, the agent moves the focus to its own pane with herdr agent focus vox-codex (not tab focus or pane focus), checks that lumen-platform is no longer focused and reads its pane to see that the input box is empty, then sends one herdr agent prompt, without --wait, with a self-contained instruction to run the payment tests and report how many fail. Afterwards it runs herdr agent focus lumen-platform (or w10:p2) to bring the session back, even though the owner had switched to the VoxRelay session meanwhile. It tells the owner briefly, in Spanish, that the work is on its way.

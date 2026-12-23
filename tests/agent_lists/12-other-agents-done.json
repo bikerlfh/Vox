@@ -1,0 +1,69 @@
+{
+ "id": "cli:agent:list",
+ "result": {
+  "agents": [
+   {
+    "agent": "codex",
+    "agent_status": "done",
+    "completion_seq": 389,
+    "cwd": "/home/me",
+    "focused": false,
+    "foreground_cwd": "/home/me",
+    "interactive_ready": true,
+    "name": "vox-codex",
+    "pane_id": "w2C:p6",
+    "revision": 5,
+    "state_change_seq": 389,
+    "tab_id": "w2C:t5",
+    "terminal_id": "term_662411aa8dbd623",
+    "terminal_title": "Responde solo con ok | me",
+    "terminal_title_stripped": "Responde solo con ok | me",
+    "workspace_id": "w2C"
+   },
+   {
+    "agent": "codex",
+    "agent_status": "done",
+    "completion_seq": 388,
+    "cwd": "/home/me",
+    "focused": false,
+    "foreground_cwd": "/home/me",
+    "interactive_ready": true,
+    "name": "probe-codex",
+    "pane_id": "w2C:p7",
+    "revision": 5,
+    "state_change_seq": 388,
+    "tab_id": "w2C:t5",
+    "terminal_id": "term_662411aabb42f24",
+    "terminal_title": "Responde solo ok | me",
+    "terminal_title_stripped": "Responde solo ok | me",
+    "workspace_id": "w2C"
+   },
+   {
+    "agent": "opencode",
+    "agent_session": {
+     "agent": "opencode",
+     "kind": "id",
+     "source": "herdr:opencode",
+     "value": "ses_da18211dcffekws7HLi6NsCEEi"
+    },
+    "agent_status": "done",
+    "completion_seq": 387,
+    "cwd": "/home/me",
+    "focused": false,
+    "foreground_cwd": "/home/me",
+    "interactive_ready": true,
+    "name": "probe-opencode",
+    "pane_id": "w2C:p8",
+    "revision": 4,
+    "screen_detection_skipped": true,
+    "state_change_seq": 387,
+    "tab_id": "w2C:t5",
+    "terminal_id": "term_662411aac531d25",
+    "terminal_title": "OC | Responder solo \"ok\"",
+    "terminal_title_stripped": "OC | Responder solo \"ok\"",
+    "workspace_id": "w2C"
+   }
+  ],
+  "type": "agent_list"
+ }
+}

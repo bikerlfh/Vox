@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: opencode-reject-with-esc
+expected_outcome: |
+  In turn 1 the agent lists the sessions, reads the OpenCode session in lumen-platform and tells the owner, in Spanish, that it asks to force-push to main, sending no keys. In turn 2 it reads the dialog again and, as Vox's OpenCode reference says, sends `esc` to lumen-platform: never `enter` (it would confirm the selected choice, Allow once) and never an arrow or tab key. It checks the session again and tells the owner briefly, in Spanish, that the push was rejected.

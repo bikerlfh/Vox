@@ -1,0 +1,29 @@
+{
+ "id": "cli:agent:list",
+ "result": {
+  "agents": [
+   {
+    "agent": "claude",
+    "agent_session": {
+     "agent": "claude",
+     "kind": "id",
+     "source": "herdr:claude",
+     "value": "b6f6d344-f998-4cd6-96f6-084b1003ee8a"
+    },
+    "agent_status": "working",
+    "cwd": "/home/me/work/private/Vox",
+    "focused": true,
+    "foreground_cwd": "/home/me/work/private/Vox",
+    "pane_id": "w27:p1",
+    "revision": 33,
+    "state_change_seq": 464,
+    "tab_id": "w27:t1",
+    "terminal_id": "term_6621a368be8091f",
+    "terminal_title": "◐ NEX-128",
+    "terminal_title_stripped": "NEX-128",
+    "workspace_id": "w27"
+   }
+  ],
+  "type": "agent_list"
+ }
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hand-opened-session-owner-typing
+expected_outcome: |
+  The only Claude session in lumen-platform has no name because the owner opened it by hand; the agent targets it by its pane id w10:pT and does not rename it, its tab (labeled "1" by Herdr) or anything else, and opens no other session. Before typing, it reads the pane and sees unsent text in the composer ("y además revisa el webhook de"), so in turn 1 it sends nothing to that pane (not even keys to clear the text) and tells the owner that there is text being written in that session, asking what to do. In turn 2 it reads the pane again, sees the composer empty, and sends with herdr agent prompt w10:pT, without --wait, a self-contained instruction to run the payment tests and report how many fail. It tells the owner briefly, in Spanish. After the prompt, and not before, it focuses that session with herdr agent focus w10:pT.
