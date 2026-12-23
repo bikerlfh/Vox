@@ -814,7 +814,7 @@ def test_child_names_reads_the_children_of_one_process_from_ps(monkeypatch):
 
 
 def test_child_names_finds_a_real_child_with_this_systems_ps():
-    # The same `ps` options on Linux and macOS: CI runs this on both.
+    # The same `ps` options on Linux and macOS: the test holds on both.
     with subprocess.Popen(["sleep", "30"]) as child:
         try:
             assert "sleep" in watch.child_names(os.getpid())

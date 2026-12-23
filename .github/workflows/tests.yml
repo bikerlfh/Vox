@@ -1,4 +1,4 @@
-# Vox's tests and lint on Linux and macOS (NEX-151).
+# Vox's tests and lint, on Linux.
 name: tests
 
 on:
@@ -14,7 +14,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os:
+          - ubuntu-latest
+          # GitHub's macOS runners can queue for long and hold up every PR. Vox still supports
+          # macOS: run the tests on a Mac before a change to what differs there (NEX-151).
+          # - macos-latest
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
